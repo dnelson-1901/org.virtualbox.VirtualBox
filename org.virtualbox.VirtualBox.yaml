@@ -126,8 +126,8 @@ modules:
           - --enable-samples
         sources:
           - type: archive
-            url: https://downloads.sourceforge.net/gsoap2/gsoap_2.8.145.zip
-            sha256: 176767e2443f3586048108209d9424a71b0ae7ba2658655878ab513edec1eede
+            url: https://downloads.sourceforge.net/gsoap2/gsoap_2.8.147.zip
+            sha256: 112e92a40e734566f57f782b61e39b4ebbe9049f0f1cae49893272f59dd096e2
             x-checker-data:
               type: anitya
               stable-only: true
